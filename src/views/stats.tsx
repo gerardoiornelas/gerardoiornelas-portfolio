@@ -32,7 +32,7 @@ const StatsPage: React.FC = () => {
   return (
     <LayoutAlt>
       <Container maxWidth="md" sx={{ py: 8 }}>
-        <Title variant="segmentAlt">Operational Stats</Title>
+        <Title variant="segmentAlt" component="h1">Operational Stats</Title>
         <Typography sx={{ mt: 2, mb: 4 }}>
           Live targets for performance, accessibility, and security baselines.
         </Typography>

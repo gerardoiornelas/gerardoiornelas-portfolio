@@ -11,7 +11,7 @@ const ManifestoPage: React.FC = () => {
   return (
     <LayoutAlt>
       <Container maxWidth="md" sx={{ py: 8 }}>
-        <Title variant="segmentAlt">
+        <Title variant="segmentAlt" component="h1">
           Verifiably Human: An Earlier Argument
         </Title>
         <Box sx={{ mt: 3, mb: 4, p: 3, borderLeft: "3px solid", borderColor: "warning.main", bgcolor: "rgba(237, 108, 2, 0.06)" }}>

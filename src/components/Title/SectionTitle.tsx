@@ -3,6 +3,7 @@ import { Typography, TypographyProps } from "@mui/material"
 
 export interface SectionTitleProps extends TypographyProps {
   children: React.ReactNode
+  component?: React.ElementType
   subtitle?: boolean
   align?: "inherit" | "left" | "center" | "right" | "justify"
 }

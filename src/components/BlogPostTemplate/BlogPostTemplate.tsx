@@ -46,7 +46,7 @@ export const BlogPostTemplate: React.FC<BlogPostTemplateProps> = ({ data }) => {
                   />
                 </Box>
               )}
-              <Title variant="segment">{frontmatter.title}</Title>
+              <Title variant="segment" component="h1">{frontmatter.title}</Title>
               <Typography
                 variant="h6"
                 color="primary"

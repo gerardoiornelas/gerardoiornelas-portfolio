@@ -14,7 +14,7 @@ export const PageNotFound: React.FC = () => {
           <Grid item xs={12} md={2}></Grid>
           <Grid item xs={12} md={8}>
             <Box>
-              <SectionTitle subtitle align="center">
+              <SectionTitle subtitle component="h1" align="center">
                 Oops! Something went wrong.
               </SectionTitle>
               <Typography align="center">

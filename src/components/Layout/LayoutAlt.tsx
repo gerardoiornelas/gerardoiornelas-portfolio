@@ -51,7 +51,7 @@ export const LayoutAlt: React.FC<LayoutAltProps> = ({ children }) => {
                 }}
               >
                 <ButtonBase onClick={() => navigate("/")}>
-                  <Typography variant="h5" component="h1">
+                  <Typography variant="h5" component="div">
                     {isSmall ? "Gerardo I. Ornelas" : "Gerardo I. Ornelas"}
                   </Typography>
                 </ButtonBase>

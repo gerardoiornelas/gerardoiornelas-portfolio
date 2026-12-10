@@ -3,6 +3,7 @@ import { Typography, TypographyProps } from "@mui/material"
 
 interface HeroTitleProps extends TypographyProps {
   white?: boolean
+  component?: React.ElementType
   children: React.ReactNode
 }
 

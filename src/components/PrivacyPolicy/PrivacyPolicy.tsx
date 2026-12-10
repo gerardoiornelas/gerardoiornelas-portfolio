@@ -7,7 +7,7 @@ export const PrivacyPolicy: React.FC = () => {
   return (
     <LayoutAlt>
       <Container>
-        <Typography variant="h5">Privacy Policy</Typography>
+        <Typography variant="h5" component="h1">Privacy Policy</Typography>
         <Typography>
           Gerardo I. Ornelas ("we," "us," or "our") respects the privacy of our
           users ("user," "you," or "your") and has created this privacy policy

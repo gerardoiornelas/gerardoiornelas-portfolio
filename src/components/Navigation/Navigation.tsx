@@ -127,7 +127,7 @@ export const Navigation: React.FC<YAxisProps> = ({
                   textDecoration: "none",
                 }}
               >
-                <Typography variant="h5" component="h1">
+                <Typography variant="h5" component="div">
                   {isSmall ? "Gerardo I. Ornelas" : "Gerardo I. Ornelas"}
                 </Typography>
               </Scrollchor>

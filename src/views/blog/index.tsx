@@ -27,7 +27,7 @@ const BlogIndexPage: React.FC<PageProps<BlogIndexData>> = ({ data }) => {
       <Box py={6}>
         <Container maxWidth="md">
           <Box mb={4}>
-            <Title variant="segmentAlt">Blog</Title>
+            <Title variant="segmentAlt" component="h1">Blog</Title>
             <Typography color="text.secondary">
               Research and field notes on governed AI, execution evidence, and
               trusted visibility in high-trust markets.

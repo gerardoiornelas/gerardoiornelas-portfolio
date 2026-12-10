@@ -26,7 +26,7 @@ export const Thanks: React.FC = () => {
           <Box component="img" src={ImgThanks} alt="robot saying thank you" />
         </Box>
         <Box mb={4}>
-          <Title variant="segmentAlt" align="center">
+          <Title variant="segmentAlt" component="h1" align="center">
             Thank you!
           </Title>
           <Typography align="center">

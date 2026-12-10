@@ -2,6 +2,7 @@ import React from "react"
 import { Typography, Box, TypographyProps } from "@mui/material"
 
 interface SegmentTitleProps extends TypographyProps {
+  component?: React.ElementType
   subtitle?: React.ReactNode
   textShadowColor?: string
 }

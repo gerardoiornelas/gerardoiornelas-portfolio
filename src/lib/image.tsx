@@ -15,7 +15,7 @@ export function ResponsiveImage({ image, alt, style, imgStyle }: {
   return (
     <div style={{ position: "relative", overflow: "hidden", display: "inline-block", verticalAlign: "top", ...style }}>
       <div style={{ maxWidth: image.width, display: "block" }}>
-        <img aria-hidden="true" role="presentation" alt="" src={`data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='${image.width}' height='${image.height}'%3E%3C/svg%3E`} style={{ maxWidth: "100%", display: "block", position: "static" }} />
+        <svg aria-hidden="true" focusable="false" width={image.width} height={image.height} viewBox={`0 0 ${image.width} ${image.height}`} style={{ maxWidth: "100%", height: "auto", display: "block", position: "static" }} />
       </div>
       <img src={image.src} srcSet={image.srcSet} sizes={`(min-width: ${image.width}px) ${image.width}px, 100vw`} width={image.width} height={image.height} alt={alt} loading="lazy" decoding="async" style={{ width: "100%", height: "100%", margin: 0, position: "absolute", inset: 0, objectFit: "cover", ...imgStyle }} />
     </div>
