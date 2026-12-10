@@ -37,6 +37,15 @@ export const Contact: React.FC = () => {
             action="/thanks"
             data-netlify="true"
             data-netlify-honeypot="bot-field"
+            onSubmit={() => {
+              const w = window as typeof window & {
+                gtag?: (...args: unknown[]) => void
+              }
+              w.gtag?.("event", "briefing_request_submit", {
+                method: "contact_form",
+                page_path: window.location.pathname,
+              })
+            }}
           >
             <input type="hidden" name="bot-field" />
             <input type="hidden" name="form-name" value="contact" />

@@ -26,6 +26,94 @@ const { styles } = Astro.props
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-J0ENF326VF');
+
+      if (!window.__gioAnalyticsInit) {
+        window.__gioAnalyticsInit = true;
+
+        document.addEventListener('click', function (event) {
+          var target = event.target && event.target.closest ? event.target.closest('a, button') : null;
+          if (!target) return;
+
+          var href = target.getAttribute('href') || '';
+          var label = (target.textContent || '').trim().slice(0, 80);
+
+          if (
+            href === '#contact' ||
+            href === '/#contact' ||
+            target.hasAttribute('data-cta') ||
+            /request a briefing/i.test(label)
+          ) {
+            gtag('event', 'cta_click', {
+              cta_label: label || 'cta',
+              cta_href: href || undefined,
+              page_path: window.location.pathname,
+            });
+          }
+
+          if (target.tagName === 'A' && /^https?:\/\//i.test(href)) {
+            try {
+              var url = new URL(href);
+              if (url.hostname !== window.location.hostname) {
+                gtag('event', 'outbound_link_click', {
+                  link_url: href,
+                  link_domain: url.hostname,
+                  link_text: label || undefined,
+                  page_path: window.location.pathname,
+                });
+              }
+            } catch (e) {}
+          }
+        });
+
+        var cleanupRead = null;
+        document.addEventListener('astro:page-load', function () {
+          if (typeof cleanupRead === 'function') {
+            cleanupRead();
+            cleanupRead = null;
+          }
+
+          var path = window.location.pathname;
+          if (!/^\/(blog|research)\//.test(path)) return;
+
+          var engagedSent = false;
+          var timeReached = false;
+          var scrollReached = false;
+
+          function maybeSendEngaged() {
+            if (engagedSent || !timeReached || !scrollReached) return;
+            engagedSent = true;
+            gtag('event', 'article_engaged_read', {
+              page_path: path,
+              page_title: document.title,
+            });
+            cleanup();
+          }
+
+          function onScroll() {
+            var docEl = document.documentElement;
+            var scrollHeight = docEl.scrollHeight - window.innerHeight;
+            if (scrollHeight <= 0 || window.scrollY / scrollHeight >= 0.75) {
+              scrollReached = true;
+              maybeSendEngaged();
+            }
+          }
+
+          var timer = window.setTimeout(function () {
+            timeReached = true;
+            maybeSendEngaged();
+          }, 45000);
+
+          window.addEventListener('scroll', onScroll, { passive: true });
+          onScroll();
+
+          function cleanup() {
+            window.clearTimeout(timer);
+            window.removeEventListener('scroll', onScroll);
+          }
+
+          cleanupRead = cleanup;
+        });
+      }
     </script>
     <style is:global>
       /* Match the previous instantaneous route swap, without a cross-fade. */

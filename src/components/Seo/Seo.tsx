@@ -32,7 +32,8 @@ const toAbsoluteUrl = (value: string) => {
 
 const getCanonicalUrl = (pathname?: string) => {
   if (!pathname || pathname === "/") return SITE_URL
-  return `${SITE_URL}${pathname}`
+  const normalized = pathname.endsWith("/") ? pathname : `${pathname}/`
+  return `${SITE_URL}${normalized}`
 }
 
 export const Seo: React.FC<SeoProps> = ({

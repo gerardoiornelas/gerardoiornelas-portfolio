@@ -20,6 +20,36 @@ Gerardo I. Ornelas is a systems architect, founder, and advisor working across t
 
 ## Canonical Direct Answers (AEO Fast Extracts)
 
+### AI Visibility Is Measurable. It Still Isn’t Revenue.
+- **URL:** https://www.gerardoiornelas.com/blog/ai-search-visibility-measurement-not-revenue/
+- **Target Question:** How should a business measure AI-search visibility without confusing it with revenue?
+- **Direct Answer:** Measure inclusion, impressions/share, clicks/CTR, qualified behavior, then verified outcomes. Discovery is more observable; no visibility metric alone proves leads, sales, revenue or causal uplift.
+
+### The System Prompt Is Not the Policy
+- **URL:** https://www.gerardoiornelas.com/blog/system-prompt-is-not-the-policy/
+- **Target Question:** How can we know whether an AI assistant follows its behavioral rules?
+- **Direct Answer:** A system prompt states how an assistant should behave; it does not establish that the behavior occurred. In consequential conversations, human control requires rules observable in outputs, audited across sessions, and challengeable when they fail. Interfaces must preserve hesitation, refusal, and choosing not to decide.
+
+### Agency Is Not Another Click
+- **URL:** https://www.gerardoiornelas.com/blog/agency-is-not-another-click/
+- **Target Question:** Does human agency require approval before an automated system acts?
+- **Direct Answer:** Human agency does not require initiating or approving every beneficial automated action. It requires legible inference and uncertainty, notice of what changed, and reliable ways to contest, correct, or reverse the outcome. Approval before action is one control; understanding and recovery after action are others.
+
+### Always-On AI Needs an Interruption Contract
+- **URL:** https://www.gerardoiornelas.com/blog/always-on-ai-interruption-contract/
+- **Target Question:** When should an always-on voice AI interrupt a person?
+- **Direct Answer:** An always-on voice AI should interrupt only under rules a person can understand and change. Those rules should distinguish silence, assistance and urgent warning; define what justifies intervention; show the active mode; and let people dismiss or correct future interruptions. Listening does not grant unlimited permission to speak.
+
+### The Bystander Is Also Part of the Interface
+- **URL:** https://www.gerardoiornelas.com/blog/ai-memory-wearables-bystander-role/
+- **Target Question:** How should AI memory wearables handle people who never chose to use them?
+- **Direct Answer:** AI memory wearables should treat nearby people as affected participants. Capture should be legible, refusal or redaction practical where possible, and inference and retention limited. A “personal” archive should not erase the agency of people whose lives helped create it.
+
+### AI Search Should Help You Form the Question, Not Just Answer It
+- **URL:** https://www.gerardoiornelas.com/blog/ai-search-form-the-question/
+- **Target Question:** How should AI help when I do not yet know what question to ask?
+- **Direct Answer:** When the question is unclear, AI should support bounded exploration: show multiple paths, preserve user-controlled reading traces, and shift into resolution mode once the information need stabilizes. Early evidence is suggestive; it does not establish better long-term research quality.
+
 ### Digital Ownership and the Exit Test
 - **Target Question:** Do you own a digital asset if you cannot use it outside a platform?
 - **Direct Answer:** A blockchain token can record control and transfer history, but meaningful digital ownership requires five distinct conditions: control, continuity, recognition, rights, and utility. When an asset loses its function, media, or recognition outside a single platform, the holder has verifiable tenancy rather than durable ownership.

@@ -36,8 +36,14 @@ As of 2026-10-08: Workboard observed 85.3% higher mean weighted tokens for cerem
 - [The Trust Stack Part III: The Silicon Root of Trust](https://www.gerardoiornelas.com/blog/trust-stack-hardware-capture-attestation/): What hardware secure capture can—and cannot—prove about real-world capture truth.
 - [The Trust Stack Part IV: Beyond the Badge: Capability-Based Provenance](https://www.gerardoiornelas.com/blog/beyond-the-badge-capability-based-provenance/): Why provenance requires explicit, scoped, time-bound, and revocable capabilities at consequential boundaries.
 
-## Key Articles on AI Governance, Agency & Digital Ownership
+## Key Articles on AI Visibility, Human–AI Interaction & Governance
 
+- [AI Visibility Is Measurable. It Still Isn’t Revenue.](https://www.gerardoiornelas.com/blog/ai-search-visibility-measurement-not-revenue/): How to measure AI-search visibility across discovery, engagement, qualification, and outcome layers without confusing visibility with revenue.
+- [The System Prompt Is Not the Policy](https://www.gerardoiornelas.com/blog/system-prompt-is-not-the-policy/): Why behavioral rules in consequential AI conversations must be observable in outputs, audited across sessions, and challengeable.
+- [Agency Is Not Another Click](https://www.gerardoiornelas.com/blog/agency-is-not-another-click/): How proactive automated systems preserve human agency through uncertainty disclosure, notice, and contest/recovery rather than extra approval screens.
+- [Always-On AI Needs an Interruption Contract](https://www.gerardoiornelas.com/blog/always-on-ai-interruption-contract/): Legible rules distinguishing silence, assistance, and urgent warning in always-on voice AI.
+- [The Bystander Is Also Part of the Interface](https://www.gerardoiornelas.com/blog/ai-memory-wearables-bystander-role/): Why AI memory wearables must treat nearby people as affected participants with legible capture and bounded retention.
+- [AI Search Should Help You Form the Question, Not Just Answer It](https://www.gerardoiornelas.com/blog/ai-search-form-the-question/): Supporting bounded exploration and user-controlled reading traces before resolving into answers.
 - [Ownership Without Exit Is Just Tenancy](https://www.gerardoiornelas.com/blog/digital-ownership-without-exit/): Why ledger control alone is not complete digital ownership without continuity, recognition, and a credible exit test.
 - [The Interface Ended. The Interaction Didn’t.](https://www.gerardoiornelas.com/blog/ai-rehearsal-after-interface/): How AI rehearsal affects human participation after the interface is gone, and why transfer and dependence must be measured separately.
 - [Ambient Authority: The Silent Killer of Agentic Workflows](https://www.gerardoiornelas.com/blog/ambient-authority-the-silent-killer-of-agentic-workflows/): How permanent or ambient credentials create catastrophic failure modes in autonomous agents.
