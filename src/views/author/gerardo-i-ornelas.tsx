@@ -1,10 +1,25 @@
 import { withPage } from "../../lib/site"
 import * as React from "react"
 import { Link, type HeadFC } from "../../lib/site"
-import { Box, Container, Grid, Stack, Typography } from "@mui/material"
+import {
+  Box,
+  Container,
+  Divider,
+  Grid,
+  Link as MuiLink,
+  Stack,
+  Typography,
+} from "@mui/material"
 import { LayoutAlt } from "../../components/Layout"
 import { Seo, seoDefaults } from "../../components/Seo"
 import ImgAuthor from "../../images/hero-author.png?url"
+import {
+  contactEmail,
+  education,
+  experience,
+  experienceLine,
+  services,
+} from "../../content/profile"
 
 const AuthorPage: React.FC = () => {
   return (
@@ -13,7 +28,7 @@ const AuthorPage: React.FC = () => {
         <Container maxWidth="md">
           <Grid container spacing={4} alignItems="center">
             <Grid item xs={12} md={7}>
-              <Typography variant="h4" component="h3">
+              <Typography variant="h4" component="h1">
                 Gerardo I. Ornelas
               </Typography>
               <Typography variant="h6" color="primary" sx={{ mb: 2 }}>
@@ -30,10 +45,9 @@ const AuthorPage: React.FC = () => {
               </Typography>
               <Typography paragraph>
                 His mortgage AI governance practice operates through Crittora.
-                His AI visibility practice includes work as WUN AEO Director
-                and with XEO Labs. He is also the author of the Agent Permission
-                Protocol, a framework for explicit authority and reviewable
-                evidence.
+                His AI visibility practice includes work on XEO Director by XEO
+                Labs. He is also the author of the Agent Permission Protocol, a
+                framework for explicit authority and reviewable evidence.
               </Typography>
               <Typography paragraph>
                 His writing and speaking explain the connecting doctrine:
@@ -59,6 +73,11 @@ const AuthorPage: React.FC = () => {
                   <Typography>
                     <Link to="/#contact">Request a briefing</Link>
                   </Typography>
+                  <Typography>
+                    <MuiLink href={`mailto:${contactEmail}`}>
+                      Email Gerardo at {contactEmail}
+                    </MuiLink>
+                  </Typography>
                 </Stack>
               </Box>
             </Grid>
@@ -71,6 +90,74 @@ const AuthorPage: React.FC = () => {
               />
             </Grid>
           </Grid>
+
+          <Divider sx={{ my: 6 }} />
+
+          <Box component="section" sx={{ mb: 6 }}>
+            <Typography variant="h5" component="h2" sx={{ mb: 1 }}>
+              Experience
+            </Typography>
+            <Typography paragraph>{experienceLine}</Typography>
+            <Stack spacing={3}>
+              {experience.map(entry => (
+                <Box key={`${entry.employer}-${entry.role}`}>
+                  <Typography variant="h6" component="h3">
+                    {entry.role}, {entry.employer}
+                  </Typography>
+                  <Typography variant="body2" color="text.secondary">
+                    {entry.dates}
+                  </Typography>
+                  {entry.summary ? (
+                    <Typography sx={{ mt: 0.5 }}>{entry.summary}</Typography>
+                  ) : null}
+                </Box>
+              ))}
+            </Stack>
+          </Box>
+
+          <Box component="section" sx={{ mb: 6 }}>
+            <Typography variant="h5" component="h2" sx={{ mb: 1 }}>
+              Services
+            </Typography>
+            <Stack spacing={2}>
+              {services.map(service => (
+                <Box key={service.name}>
+                  <Typography variant="h6" component="h3">
+                    {service.name}
+                  </Typography>
+                  <Typography>{service.description}</Typography>
+                </Box>
+              ))}
+            </Stack>
+          </Box>
+
+          <Box component="section" sx={{ mb: 6 }}>
+            <Typography variant="h5" component="h2" sx={{ mb: 1 }}>
+              Education
+            </Typography>
+            <Typography>
+              {education.degree} {education.field} ({education.concentration}),{" "}
+              {education.institution}
+            </Typography>
+          </Box>
+
+          <Box component="section" sx={{ mb: 6 }}>
+            <Typography variant="h5" component="h2" sx={{ mb: 1 }}>
+              Recognition
+            </Typography>
+            <Typography>Marquis Who's Who honored listee, May 2024.</Typography>
+          </Box>
+
+          <Box component="section">
+            <Typography variant="h5" component="h2" sx={{ mb: 1 }}>
+              Contact
+            </Typography>
+            <Typography>
+              Gerardo is based in San Antonio, TX. Email{" "}
+              <MuiLink href={`mailto:${contactEmail}`}>{contactEmail}</MuiLink>{" "}
+              or <Link to="/#contact">request a briefing</Link>.
+            </Typography>
+          </Box>
         </Container>
       </Box>
     </LayoutAlt>
@@ -83,9 +170,14 @@ export const Head: HeadFC = () => {
     "@type": "Person",
     name: "Gerardo I. Ornelas",
     url: `${seoDefaults.siteUrl}/author/gerardo-i-ornelas/`,
-      jobTitle: "Systems Architect, Founder, and Advisor",
+    jobTitle: "Systems Architect, Founder, and Advisor",
     description:
       "Gerardo I. Ornelas works on mortgage AI governance, execution evidence, and AI-era visibility systems.",
+    email: `mailto:${contactEmail}`,
+    alumniOf: {
+      "@type": "CollegeOrUniversity",
+      name: education.institution,
+    },
     knowsAbout: [
       "Mortgage AI governance",
       "AI controls and evidence",

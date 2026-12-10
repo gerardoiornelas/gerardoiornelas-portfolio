@@ -10,6 +10,7 @@ import {
 
 import { RowCol, Row, Col } from "../RowCol"
 import { Title } from "../Title"
+import { contactEmail } from "../../content/profile"
 
 export const Contact: React.FC = () => {
   const theme = useTheme()
@@ -26,6 +27,18 @@ export const Contact: React.FC = () => {
           Request a briefing for mortgage AI governance, AI visibility and
           cross-engine strategy, speaking, research, or senior advisory work in
           high-trust markets.
+        </Box>
+        <Box textAlign="center" maxWidth="md" mx="auto" mt={2}>
+          Prefer email? <a href={`mailto:${contactEmail}`}>{contactEmail}</a>
+        </Box>
+        <Box
+          textAlign="center"
+          maxWidth="md"
+          mx="auto"
+          mt={1}
+          sx={{ opacity: 0.8 }}
+        >
+          San Antonio, TX
         </Box>
       </RowCol>
       <Row justifyContent="center">

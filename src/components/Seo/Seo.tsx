@@ -7,6 +7,19 @@ const DEFAULT_TITLE =
 const DEFAULT_DESCRIPTION =
   "Gerardo I. Ornelas is a systems architect, founder, and advisor working on mortgage AI governance, execution evidence, and AI-era visibility systems."
 const DEFAULT_IMAGE = "/brand.png"
+export const VIOLETEK_ORG_ID = "https://violetek.com/#organization"
+
+// JSON.stringify leaves "<", ">" and "&" as-is; inside a <script> a "</script>" in any
+// string would end the block early. Escaping them as \u sequences keeps the JSON identical.
+const serializeJsonLd = (schema: Record<string, unknown>) =>
+  JSON.stringify(schema)
+    .replace(/</g, "\\u003c")
+    .replace(/>/g, "\\u003e")
+    .replace(/&/g, "\\u0026")
+    .split(String.fromCharCode(0x2028))
+    .join("\\u2028")
+    .split(String.fromCharCode(0x2029))
+    .join("\\u2029")
 
 interface SeoProps {
   title?: string
@@ -78,6 +91,19 @@ export const Seo: React.FC<SeoProps> = ({
         "https://x.com/gerardoiornelas",
         "https://www.linkedin.com/in/gerardo-i-ornelas/",
       ],
+      worksFor: [
+        {
+          "@type": "Organization",
+          name: "Crittora",
+          url: "https://www.crittora.com/",
+        },
+        {
+          "@type": "Organization",
+          "@id": VIOLETEK_ORG_ID,
+          name: "Violetek LLC",
+          url: "https://violetek.com",
+        },
+      ],
     },
   ]
 
@@ -110,7 +136,7 @@ export const Seo: React.FC<SeoProps> = ({
         <script
           key={`jsonld-${index}`}
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
+          dangerouslySetInnerHTML={{ __html: serializeJsonLd(schema) }}
         />
       ))}
     </>

@@ -7,6 +7,7 @@ import ArrowForwardIcon from "@mui/icons-material/ArrowForward"
 import { RowCol } from "../RowCol"
 import { Title } from "../Title"
 import { AnimateOnScroll } from "../AnimateOnScroll"
+import { byline } from "../../content/profile"
 
 import BlogCard from "./BlogCard"
 
@@ -35,6 +36,14 @@ export const Blog: React.FC = () => {
             <Title variant="segment" align="center">
               Research & Field Notes
             </Title>
+            <Typography
+              variant="body2"
+              color="text.secondary"
+              align="center"
+              sx={{ mt: 1 }}
+            >
+              {byline}
+            </Typography>
           </AnimateOnScroll>
         </RowCol>
         <RowCol mb={4}>

@@ -11,6 +11,8 @@ import {
 import { RowCol } from "../RowCol"
 import { StyledHome } from "../Home/Home.styled"
 import { AnimateOnScroll } from "../AnimateOnScroll"
+import { Link } from "../../lib/site"
+import { experienceLine } from "../../content/profile"
 import LogoVerizon from "../../images/xp/verizon.svg?url"
 import LogoGE from "../../images/xp/ge.svg?url"
 import LogoAmfam from "../../images/xp/amfam.svg?url"
@@ -43,7 +45,7 @@ export const About: React.FC = () => {
                   rowGap={3}
                   sx={{ opacity: 0.7 }}
                 >
-                  <Tooltip title="Verizon — Zero-trust migration leadership">
+                  <Tooltip title="Verizon: technical lead, then IT Manager, Design Technology (2017–2020)">
                     <Box
                       component="img"
                       src={LogoVerizon}
@@ -56,7 +58,7 @@ export const About: React.FC = () => {
                       alt="Verizon"
                     />
                   </Tooltip>
-                  <Tooltip title="GE — Edge-grade reliability programs">
+                  <Tooltip title="GE Digital: Senior Software Engineer (2017)">
                     <Box
                       component="img"
                       src={LogoGE}
@@ -69,7 +71,7 @@ export const About: React.FC = () => {
                       alt="General Electric"
                     />
                   </Tooltip>
-                  <Tooltip title="American Family Insurance — Security advisory">
+                  <Tooltip title="American Family Insurance: UI Architect, then Senior Engineering Manager (2020–2025)">
                     <Box
                       component="img"
                       src={LogoAmfam}
@@ -82,7 +84,7 @@ export const About: React.FC = () => {
                       alt="American Family Insurance"
                     />
                   </Tooltip>
-                  <Tooltip title="Blue Cross Blue Shield Florida — Regulated data protections">
+                  <Tooltip title="Florida Blue: software developer to Senior IT Developer (2011–2017)">
                     <Box
                       component="img"
                       src={LogoBCBS}
@@ -92,9 +94,14 @@ export const About: React.FC = () => {
                         filter: "grayscale(1)",
                         objectFit: "contain",
                       }}
-                      alt="Blue Cross Blue Shield Florida"
+                      alt="Florida Blue"
                     />
                   </Tooltip>
+                </Box>
+                <Box textAlign="center" mt={4}>
+                  <Typography color="text.secondary">
+                    {experienceLine}
+                  </Typography>
                 </Box>
               </AnimateOnScroll>
             </Container>
@@ -109,9 +116,9 @@ export const About: React.FC = () => {
 
                       <Box mb={4}>
                         <Typography>
-                          My background spans large-scale software architecture,
-                          user experience, and security across enterprise and
-                          regulated environments. That work led to a consistent
+                          My background spans large-scale software architecture
+                          and user experience across enterprise and regulated
+                          environments. That work led to a consistent
                           conclusion:{" "}
                           <Box component="span" fontWeight={`bold`}>
                             consequential systems need explicit, bounded
@@ -137,8 +144,8 @@ export const About: React.FC = () => {
                         <Box component="span" fontWeight={`bold`}>
                           Crittora
                         </Box>{" "}
-                        for mortgage AI governance, work as WUN AEO Director
-                        and with XEO Labs on cross-engine visibility, and{" "}
+                        for mortgage AI governance, XEO Director by XEO Labs
+                        for cross-engine visibility, and{" "}
                         <Box component="span" fontWeight={`bold`}>
                           UI-GATES
                         </Box>{" "}
@@ -146,6 +153,15 @@ export const About: React.FC = () => {
                         governed action in operations and reliable evidence in
                         the public information people use to make decisions.
                       </Typography>
+
+                      {/* The theme's link purple vanishes on this purple gradient. */}
+                      <Box mt={4} sx={{ "& a": { color: "text.primary", textDecoration: "underline" } }}>
+                        <Typography>
+                          <Link to="/author/gerardo-i-ornelas/">
+                            About Gerardo
+                          </Link>
+                        </Typography>
+                      </Box>
                     </Box>
                   </AnimateOnScroll>
                 </Container>

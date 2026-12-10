@@ -11,6 +11,7 @@ import {
 } from "@mui/material"
 
 import { Social } from "../Social"
+import { contactEmail } from "../../content/profile"
 
 export const Footer: React.FC = () => {
   const theme = useTheme()
@@ -45,9 +46,15 @@ export const Footer: React.FC = () => {
               display="flex"
               justifyContent={isSmall ? `center` : `flex-end`}
             >
-              <Box display="flex" gap={2}>
+              <Box
+                display="flex"
+                gap={2}
+                flexWrap="wrap"
+                justifyContent={isSmall ? `center` : `flex-end`}
+              >
                 <Link to="/blog/">Blog</Link>
-                <Link to="/author/gerardo-i-ornelas/">Author</Link>
+                <Link to="/author/gerardo-i-ornelas/">About</Link>
+                <Link to={`mailto:${contactEmail}`}>Email</Link>
                 <Link to="/privacy-policy">Privacy Policy</Link>
               </Box>
             </Box>

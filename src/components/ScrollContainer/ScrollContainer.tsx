@@ -9,6 +9,7 @@ import { Projects } from "../Projects"
 import { CurriculumVitae } from "../CurriculumVitae"
 import { Blog } from "../Blog"
 import { RobotGallery } from "../RobotGallery"
+import { Faq } from "../Faq"
 import { Contact } from "../Contact"
 import { MicroMedia } from "../MicroMedia"
 // import { VerificationDemo } from "../VerificationDemo"
@@ -84,6 +85,13 @@ export const ScrollContainer: React.FC = () => {
           <CurriculumVitae />
         </Segment>
         <RobotGallery /> */}
+
+        <Segment>
+          <Box sx={{ position: "relative" }}>
+            <Box id="faq" sx={{ position: "absolute", top: topPos }}></Box>
+            <Faq />
+          </Box>
+        </Segment>
 
         <Segment>
           <Box sx={{ position: "relative" }} ref={refContact}>
