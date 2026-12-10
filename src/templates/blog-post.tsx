@@ -705,6 +705,28 @@ export const Head: HeadFC<BlogPostPageData> = ({ data }) => {
         "Observable Interaction Rules",
       ],
     },
+    "/ai-search-visibility-measurement-not-revenue": {
+      title: "AI Search Visibility Is Not Revenue",
+      description:
+        "Google’s reporting makes AI visibility measurable without making it revenue.",
+      keywords: [
+        "AI search visibility",
+        "Google Search Console",
+        "impression share",
+        "AI query groups",
+        "Search Console API",
+        "answer engine optimization",
+        "XEO Labs",
+        "attribution measurement",
+      ],
+      about: [
+        "AI Search Visibility",
+        "Google Search Console",
+        "Impression Share",
+        "Answer Engine Optimization",
+        "Measurement Attribution",
+      ],
+    },
   }
 
   const topic = topicConfig[slug] ?? {
