@@ -46,7 +46,7 @@ export const experience: ExperienceEntry[] = [
     employer: "Crittora",
     dates: "Mar 2025 – present",
     summary:
-      "Sets the technical vision and strategy for a cryptographic control platform. Crittora created the Agent Permission Protocol (APP).",
+      "Sets the technical vision and strategy for a cryptographic control platform. Gerardo authored the Agent Permission Protocol (APP), which Crittora stewards.",
   },
   {
     role: "Principal",
