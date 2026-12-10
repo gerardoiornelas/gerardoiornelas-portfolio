@@ -70,6 +70,7 @@
     "serve": "astro preview --port 9000",
     "clean": "node scripts/clean-site.mjs",
     "test": "node --test scripts/site-content.test.mjs",
+    "test:aeo": "node --test scripts/site-aeo.test.mjs",
     "generate:component": "node ./generators/generator/generate-component",
     "okf:validate": "node ./scripts/validate-okf.js",
     "okf:sync": "npm run okf:validate && echo \"Reminder: run 'graphify . --update' to refresh the knowledge graph before committing.\"",

@@ -13,6 +13,26 @@ Gerardo I. Ornelas operates across two interconnected domains where AI-era busin
 - [UI-GATES Research](https://github.com/gerardoiornelas/uigates): An experimental project investigating evidence in AI-assisted software work. Existing workflow, engine, and evaluation tools have not demonstrated token savings or a learning benefit. Verification claims at handoff are open research; no feature or results yet.
 - [Compound Engineering Playbook](https://www.gerardoiornelas.com/compound-engineering/): Reference workflow for planning changes, recording verification evidence, and candidate lessons. Efficiency and learning benefits remain unestablished.
 
+## Experience
+
+Building software since 2009 (17+ years), including roles at Florida Blue, GE Digital, Verizon and American Family Insurance.
+
+- Managing Partner & CTO, Crittora (Mar 2025 – present): Sets the technical vision and strategy for a cryptographic control platform. Crittora created the Agent Permission Protocol (APP).
+- Principal, Violetek (Jul 2017 – present): Violetek is the parent company and venture platform. It helps develop Crittora, DonorOps and WUN.ai.
+- Senior Engineering Manager, American Family Insurance (Sep 2023 – Mar 2025)
+- UI Architect, American Family Insurance (May 2020 – Sep 2023): Worked on accessible web components and an enterprise component library.
+- IT Manager, Design Technology, Verizon (Dec 2018 – Mar 2020): Led software engineers on UI development and the Verizon Design System component library.
+- Senior Member of Technical Staff, Verizon (Aug 2017 – Dec 2018): Served as technical lead for the Verizon Reactive Framework, a React component library.
+- Senior Software Engineer, GE Digital (Mar 2017 – Aug 2017)
+- Developer II → Senior IT Developer, Florida Blue (Dec 2011 – Mar 2017): Worked on front-end development, React and accessibility (WCAG).
+- Earlier web roles, Coach, Inc.; Pro-Marketing; Jax Ice Machine (Mar 2009 – Dec 2011)
+- Education: B.S. Computing and Information Science (Mobile Application Development), University of North Florida.
+
+## Contact
+
+- Email: [gerardo@violetek.com](mailto:gerardo@violetek.com)
+- Location: San Antonio, TX
+
 ## Research & Field Notes
 
 - [Research hub](https://www.gerardoiornelas.com/research/): Human–AI Interaction; Authority & Trust; and Human–Technology Futures, with each body of work labeled by status.
