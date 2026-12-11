@@ -173,7 +173,7 @@ export const Head: HeadFC<BlogPostPageData> = ({ data }) => {
         "Claudeonomics",
         "AI Agents",
         "Orchestrator",
-        "WUN.ai",
+        "WUN.ai Web Utility Nodes",
         "Agent Permission Protocol",
         "Sovereign Operator",
       ],
@@ -182,7 +182,7 @@ export const Head: HeadFC<BlogPostPageData> = ({ data }) => {
         "AI Strategy",
         "unit economics of AI",
         "AI fleet orchestration",
-        "WUN.ai",
+        "WUN.ai Web Utility Nodes",
         "Agent Permission Protocol",
       ],
       faq: [
@@ -192,7 +192,7 @@ export const Head: HeadFC<BlogPostPageData> = ({ data }) => {
         },
         {
           q: "What is WUN.ai's role in the Organizational Singularity?",
-          a: "WUN.ai provides the infrastructure for the 'Sovereign Operator,' enabling solo entrepreneurs to run secure, bounded agent fleets.",
+          a: "WUN.ai creates signed Web Utility Nodes: small tools built on one open interface that people and AI agents can use safely.",
         },
         {
           q: "How does the Agent Permission Protocol (APP) help?",

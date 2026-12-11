@@ -3,8 +3,8 @@ import React from "react"
 import type { HeadFC } from "../lib/site"
 import { ScrollContainer } from "../components/ScrollContainer"
 import { Seo } from "../components/Seo"
-import { VIOLETEK_ORG_ID } from "../components/Seo/Seo"
-import { contactEmail, faqs, services, violetek } from "../content/profile"
+import { GERARDO_PERSON_ID, VIOLETEK_ORG_ID } from "../components/Seo/Seo"
+import { contactEmail, faqs, services, violetek, violetekDescription } from "../content/profile"
 import type { ServiceProvider } from "../content/profile"
 
 const ScrollContainerPage: React.FC = () => {
@@ -38,8 +38,7 @@ const businessSchema = {
   "@id": VIOLETEK_ORG_ID,
   name: violetek.name,
   url: violetek.url,
-  description:
-    "Violetek is the parent company and venture platform of Gerardo I. Ornelas. It helps develop Crittora, DonorOps and WUN.ai.",
+  description: violetekDescription,
   email: contactEmail,
   foundingDate: "2017",
   address: {
@@ -50,6 +49,7 @@ const businessSchema = {
   },
   founder: {
     "@type": "Person",
+    "@id": GERARDO_PERSON_ID,
     name: "Gerardo I. Ornelas",
     url: "https://www.gerardoiornelas.com",
   },
