@@ -40,6 +40,9 @@ export const experienceLine: string =
 export const byline: string =
   "Articles written by Gerardo I. Ornelas, Managing Partner & CTO of Crittora and Principal of Violetek."
 
+export const violetekDescription =
+  "Violetek is the parent company and venture platform. It helps develop Crittora and DonorOps, and created WUN.ai."
+
 export const experience: ExperienceEntry[] = [
   {
     role: "Managing Partner & CTO",
@@ -52,8 +55,7 @@ export const experience: ExperienceEntry[] = [
     role: "Principal",
     employer: "Violetek",
     dates: "Jul 2017 – present",
-    summary:
-      "Violetek is the parent company and venture platform. It helps develop Crittora, DonorOps and WUN.ai.",
+    summary: violetekDescription,
   },
   {
     role: "Senior Engineering Manager",

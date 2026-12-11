@@ -18,6 +18,9 @@ interface ProjectData {
   github?: string
 }
 
+const wunSignal =
+  "A node does one useful job, declares what it can touch and change, and is checked before it runs."
+
 const projectsData: ProjectData[] = [
   {
     id: cuid(),
@@ -49,14 +52,14 @@ const projectsData: ProjectData[] = [
   },
   {
     id: cuid(),
-    title: `WUN.ai Ecosystem Engineering`,
+    title: `WUN.ai: Web Utility Nodes`,
     description: [
-      "Through WUN.ai: govern how AI work ships - Shortcake governed releases, MCP tooling, and execution-time authorization behind the WUN ecosystem.",
+      "WUN.ai is developing Web Utility Nodes: small tools built on one open interface for people and AI agents.",
+      wunSignal,
     ],
-    signal:
-      "The WUN ecosystem pairs governed release workflows with MCP-native agent infrastructure so AI-assisted work ships with evidence, not guesswork.",
+    signal: wunSignal,
     imgSrc: ImgWUN,
-    imgAlt: "WUN AI visibility systems logo",
+    imgAlt: "WUN.ai logo",
     imgWidth: 128,
     imgHeight: 84,
     url: `https://wun.ai/`,

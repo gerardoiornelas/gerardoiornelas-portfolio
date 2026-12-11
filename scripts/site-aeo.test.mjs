@@ -10,7 +10,7 @@ const PUBLIC_DIR = process.env.AEO_PUBLIC_DIR || fileURLToPath(new URL("../publi
 const HOME = "/index.html"
 const AUTHOR = "/author/gerardo-i-ornelas/index.html"
 const MIN_PAGES = 30
-const BANNED = ["Zero-trust migration", "Edge-grade", "Security advisory", "Regulated data protections", "WUN AEO Director", "Violehealth"]
+const BANNED = ["Zero-trust migration", "Edge-grade", "Security advisory", "Regulated data protections", "WUN AEO Director", "owned by Violetek", "Violehealth", "creates signed Web Utility Nodes", "Through WUN.ai: signed Web Utility Nodes"]
 
 const ENTITIES = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", rsquo: "’", lsquo: "‘", rdquo: "”", ldquo: "“", mdash: "—", ndash: "–", hellip: "…", copy: "©", middot: "·" }
 const decode = s => s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) => {
@@ -160,5 +160,28 @@ test("sitemap gives every blog post a lastmod", async () => {
   for (const u of posts) {
     assert.ok(u.lastmod, `sitemap-0.xml: ${u.loc} has no lastmod`)
     assert.match(u.lastmod, /^\d{4}-\d{2}-\d{2}(T[\d:.]+Z)?$/, `sitemap-0.xml: ${u.loc} lastmod is not a date: ${u.lastmod}`)
+  }
+})
+
+test("the built WUN.ai card, company relationship and shared Person ID agree", async () => {
+  const home = page(HOME)
+  const text = visibleText(home, BASE_STRIP)
+  const nodeDescription = "WUN.ai is developing Web Utility Nodes: small tools built on one open interface for people and AI agents."
+  assert.ok(text.includes("WUN.ai: Web Utility Nodes"))
+  assert.ok(text.includes(nodeDescription))
+  assert.ok(text.includes("A node does one useful job, declares what it can touch and change, and is checked before it runs."))
+  assert.match(home, /alt="WUN\.ai logo"/)
+  const schemas = jsonLdBlocks(HOME, home).flatMap(block => nodes(block))
+  const personId = "https://www.gerardoiornelas.com/#person"
+  assert.ok(schemas.some(node => typesOf(node).includes("Person") && node["@id"] === personId && node.name === "Gerardo I. Ornelas"))
+  const business = schemas.find(node => node["@id"] === "https://violetek.com/#organization" && node.founder)
+  assert.equal(business?.founder?.["@id"], personId)
+  const relationship = "Violetek is the parent company and venture platform. It helps develop Crittora and DonorOps, and created WUN.ai."
+  assert.equal(business?.description, relationship)
+  for (const filename of ["llms.txt", "llms-full.txt"]) {
+    const guide = await readFile(join(PUBLIC_DIR, filename), "utf8")
+    assert.ok(guide.includes(relationship), filename)
+    assert.ok(guide.includes(nodeDescription), filename)
+    assert.doesNotMatch(guide, /(?:creates signed|Through WUN\.ai: signed) Web Utility Nodes/i, filename)
   }
 })
