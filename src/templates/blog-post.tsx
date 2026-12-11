@@ -192,7 +192,7 @@ export const Head: HeadFC<BlogPostPageData> = ({ data }) => {
         },
         {
           q: "What is WUN.ai's role in the Organizational Singularity?",
-          a: "WUN.ai creates signed Web Utility Nodes: small tools built on one open interface that people and AI agents can use safely.",
+          a: "WUN.ai is developing Web Utility Nodes: small tools built on one open interface for people and AI agents.",
         },
         {
           q: "How does the Agent Permission Protocol (APP) help?",

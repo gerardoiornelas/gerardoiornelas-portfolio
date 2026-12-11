@@ -32,7 +32,7 @@ surfaces. Cross-engine strategy joins business performance, SEO, and AEO; it is
 a separate practice from Crittora and must never be described as
 Crittora-backed.
 
-WUN.ai creates signed Web Utility Nodes: small tools built on one open interface that people and AI agents can use safely.
+WUN.ai is developing Web Utility Nodes: small tools built on one open interface for people and AI agents.
 
 ### 3. Authored Systems Doctrine — Research
 

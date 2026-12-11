@@ -8,7 +8,7 @@ sources: [AGENTS.md, knowledge/reference.md]
 
 # Working context
 
-This Astro + React repository owns Gerardo I. Ornelas’s public portfolio. Crittora leads mortgage AI governance. XEO Director by XEO Labs supports AI visibility. WUN.ai creates signed Web Utility Nodes: small tools built on one open interface that people and AI agents can use safely. APP research connects Gerardo’s work across these projects. Reasoning proposes; authority decides.
+This Astro + React repository owns Gerardo I. Ornelas’s public portfolio. Crittora leads mortgage AI governance. XEO Director by XEO Labs supports AI visibility. WUN.ai is developing Web Utility Nodes: small tools built on one open interface for people and AI agents. APP research connects Gerardo’s work across these projects. Reasoning proposes; authority decides.
 
 Read the touched source and only the matching references below. Expand if the task crosses boundaries or evidence is missing. Repository source and approved decisions outrank generated Graphify retrieval. Never commit secrets, private user data, or production receipts.
 

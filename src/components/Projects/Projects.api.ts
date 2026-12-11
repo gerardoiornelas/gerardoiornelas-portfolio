@@ -54,7 +54,7 @@ const projectsData: ProjectData[] = [
     id: cuid(),
     title: `WUN.ai: Web Utility Nodes`,
     description: [
-      "Through WUN.ai: signed Web Utility Nodes, small tools built on one open interface that people and AI agents can use safely.",
+      "WUN.ai is developing Web Utility Nodes: small tools built on one open interface for people and AI agents.",
       wunSignal,
     ],
     signal: wunSignal,

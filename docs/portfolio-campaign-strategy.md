@@ -15,7 +15,7 @@ The personal site is the senior strategic layer above two concrete practices:
 3. **Doctrine:** APP, essays, briefings, speaking, and advisory work explaining
    why high-trust AI needs governed action and reliable public understanding.
 
-WUN.ai creates signed Web Utility Nodes: small tools built on one open interface that people and AI agents can use safely.
+WUN.ai is developing Web Utility Nodes: small tools built on one open interface for people and AI agents.
 
 ## Audience and Conversion
 

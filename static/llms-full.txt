@@ -5,7 +5,7 @@
 Gerardo I. Ornelas is a systems architect, founder, and advisor working across the following projects and research program:
 1. **Mortgage AI Governance (Crittora):** Work on designing controls and evidence practices for consequential mortgage AI workflows. Public implementation and outcome evidence are maintained separately from this positioning statement.
 2. **AI Visibility Systems (XEO Director by XEO Labs):** Cross-engine visibility, answer engine optimization (AEO), and technical discoverability.
-3. **WUN.ai (https://wun.ai/):** WUN.ai creates signed Web Utility Nodes: small tools built on one open interface that people and AI agents can use safely.
+3. **WUN.ai (https://wun.ai/):** WUN.ai is developing Web Utility Nodes: small tools built on one open interface for people and AI agents. A WUN node is a WebAssembly component that exposes three operations through one shared contract. describe says what the node is and what it can change, link.check tests a connection before it runs, and call runs it. People and AI agents use the same interface under the same rules.
 4. **Research & Field Notes (https://www.gerardoiornelas.com/research/):** Intellectual program organized across Human–AI Interaction, Authority & Trust, and Human–Technology Futures, asking: *What does good human–computer interaction mean when the computer is no longer waiting for the human to operate it?*
 
 ---
