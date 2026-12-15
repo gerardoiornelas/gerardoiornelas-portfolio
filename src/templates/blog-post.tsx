@@ -727,6 +727,26 @@ export const Head: HeadFC<BlogPostPageData> = ({ data }) => {
         "Measurement Attribution",
       ],
     },
+    "/evaluate-ai-product-claims-evidence": {
+      title: "How to Evaluate AI Product Claims",
+      description:
+        "An FTC case shows why businesses should verify what an AI system does, what data it uses, and what evidence supports the claim.",
+      keywords: [
+        "evaluate AI product claims",
+        "AI procurement",
+        "AI due diligence",
+        "FTC consent orders",
+        "AI consent and data use",
+        "AI claim verification",
+        "voice-data privacy",
+      ],
+      about: [
+        "AI Product Claims",
+        "AI Procurement",
+        "Consent and Data Use",
+        "Claim Verification",
+      ],
+    },
   }
 
   const topic = topicConfig[slug] ?? {

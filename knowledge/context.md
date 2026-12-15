@@ -1,7 +1,7 @@
 ---
 title: Gerardo I. Ornelas Portfolio Context
 type: architecture
-updated: 2026-12-10
+updated: 2026-12-15
 status: active
 sources: [AGENTS.md, knowledge/reference.md]
 ---
