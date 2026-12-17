@@ -2,10 +2,11 @@
 
 ## Entity & Role Definition
 
-Gerardo I. Ornelas is a systems architect, founder, and advisor working across two core operational domains and an open research program:
+Gerardo I. Ornelas is a systems architect, founder, and advisor working across the following projects and research program:
 1. **Mortgage AI Governance (Crittora):** Work on designing controls and evidence practices for consequential mortgage AI workflows. Public implementation and outcome evidence are maintained separately from this positioning statement.
-2. **AI Visibility Systems (XEO Director by XEO Labs & WUN.ai):** Cross-engine visibility, answer engine optimization (AEO), technical discoverability strategies, and governed agentic release workflows across the WUN ecosystem.
-3. **Research & Field Notes (https://www.gerardoiornelas.com/research/):** Intellectual program organized across Human–AI Interaction, Authority & Trust, and Human–Technology Futures, asking: *What does good human–computer interaction mean when the computer is no longer waiting for the human to operate it?*
+2. **AI Visibility Systems (XEO Director by XEO Labs):** Cross-engine visibility, answer engine optimization (AEO), and technical discoverability.
+3. **WUN.ai (https://wun.ai/):** WUN.ai is developing Web Utility Nodes: small tools built on one open interface for people and AI agents. A WUN node is a WebAssembly component that exposes three operations through one shared contract. describe says what the node is and what it can change, link.check tests a connection before it runs, and call runs it. People and AI agents use the same interface under the same rules.
+4. **Research & Field Notes (https://www.gerardoiornelas.com/research/):** Intellectual program organized across Human–AI Interaction, Authority & Trust, and Human–Technology Futures, asking: *What does good human–computer interaction mean when the computer is no longer waiting for the human to operate it?*
 
 ---
 
@@ -14,7 +15,7 @@ Gerardo I. Ornelas is a systems architect, founder, and advisor working across t
 Building software since 2009 (17+ years), including roles at Florida Blue, GE Digital, Verizon and American Family Insurance.
 
 - **Managing Partner & CTO, Crittora (Mar 2025 – present):** Sets the technical vision and strategy for a cryptographic control platform. Gerardo authored the Agent Permission Protocol (APP), which Crittora stewards.
-- **Principal, Violetek (Jul 2017 – present):** Violetek is the parent company and venture platform. It helps develop Crittora, DonorOps and WUN.ai.
+- **Principal, Violetek (Jul 2017 – present):** Violetek is the parent company and venture platform. It helps develop Crittora and DonorOps, and created WUN.ai.
 - **Senior Engineering Manager, American Family Insurance (Sep 2023 – Mar 2025)**
 - **UI Architect, American Family Insurance (May 2020 – Sep 2023):** Worked on accessible web components and an enterprise component library.
 - **IT Manager, Design Technology, Verizon (Dec 2018 – Mar 2020):** Led software engineers on UI development and the Verizon Design System component library.

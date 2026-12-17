@@ -2,6 +2,7 @@ import React from "react"
 
 const SITE_NAME = "Gerardo I. Ornelas"
 const SITE_URL = "https://www.gerardoiornelas.com"
+export const GERARDO_PERSON_ID = `${SITE_URL}/#person`
 const DEFAULT_TITLE =
   "Gerardo I. Ornelas | Governed AI & Trusted Visibility"
 const DEFAULT_DESCRIPTION =
@@ -73,6 +74,7 @@ export const Seo: React.FC<SeoProps> = ({
     {
       "@context": "https://schema.org",
       "@type": "Person",
+      "@id": GERARDO_PERSON_ID,
       name: "Gerardo I. Ornelas",
       url: SITE_URL,
       jobTitle: "Systems Architect, Founder, and Advisor",

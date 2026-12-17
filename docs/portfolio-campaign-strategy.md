@@ -11,16 +11,18 @@ The personal site is the senior strategic layer above two concrete practices:
 1. **Control:** mortgage AI governance, authority perimeters, evidence,
    oversight, and implementation through Crittora.
 2. **Discoverability:** AEO, SEO, cross-engine visibility, content systems,
-   and approval-led optimization through WUN AEO Director and XEO Labs.
+   and approval-led optimization through XEO Director by XEO Labs.
 3. **Doctrine:** APP, essays, briefings, speaking, and advisory work explaining
    why high-trust AI needs governed action and reliable public understanding.
+
+WUN.ai is developing Web Utility Nodes: small tools built on one open interface for people and AI agents.
 
 ## Audience and Conversion
 
 - Mortgage enterprises, consultancies, technology platforms, and AI builders
   responsible for consequential mortgage workflows should reach Crittora.
 - Regional and high-trust businesses that need credible visibility across
-  search and answer engines should reach WUN/XEO Labs.
+  search and answer engines should reach XEO Labs.
 - Leaders seeking research, speaking, or senior advisory context should use
   Gerardo's briefing form.
 
@@ -56,7 +58,7 @@ other formal MISMO relationship without exact approved wording.
 ## Success Signals
 
 - Qualified mortgage governance conversations and Crittora referrals.
-- Qualified visibility assessments and WUN/XEO Labs referrals.
+- Qualified visibility assessments and XEO Labs referrals.
 - Briefing requests, speaking invitations, and citations of the authority and
   evidence doctrine.
 - Growth in relevant branded search, direct traffic, social-to-site clicks, and

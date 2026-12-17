@@ -26,11 +26,13 @@ legal wording from the agreement or public listing.
 
 ### 2. AI Visibility Systems — Discoverability
 
-Through WUN AEO Director and XEO Labs, Gerardo helps businesses become legible,
+Through XEO Director by XEO Labs, Gerardo helps businesses become legible,
 credible, and findable across search, AI answers, content, and conversion
 surfaces. Cross-engine strategy joins business performance, SEO, and AEO; it is
 a separate practice from Crittora and must never be described as
 Crittora-backed.
+
+WUN.ai is developing Web Utility Nodes: small tools built on one open interface for people and AI agents.
 
 ### 3. Authored Systems Doctrine — Research
 
@@ -43,7 +45,7 @@ trustworthy evidence in both operations and public information.
 - Lead with the concrete practice before the doctrine.
 - Make mortgage governance the lead public practice; do not make the site a
   generic AI-consulting profile or a Crittora-only founder page.
-- Preserve the distinction between Crittora, WUN/XEO Labs, and authored
+- Preserve the distinction between Crittora, XEO Labs, WUN.ai, and authored
   research. They share a doctrine, not an offer.
 - Prefer `governed AI`, `control and evidence`, `trusted visibility`, and
   `high-trust organizations` over broad `agentic systems` claims.

@@ -8,7 +8,7 @@ Gerardo I. Ornelas operates across two interconnected domains where AI-era busin
 
 - [Crittora — Mortgage AI Governance](https://www.gerardoiornelas.com/): Work on designing controls and evidence practices for consequential mortgage AI workflows. Public implementation and outcome evidence are maintained separately from this positioning statement.
 - [XEO Director — AI Visibility Systems & AEO](https://www.gerardoiornelas.com/): Through XEO Director by XEO Labs, helps businesses achieve discoverability, credibility, and citations across LLMs and search answer engines.
-- [WUN.ai Ecosystem Engineering](https://www.gerardoiornelas.com/): Governed release workflows, MCP tooling, and execution-time authorization patterns across the WUN ecosystem.
+- [WUN.ai: Web Utility Nodes](https://wun.ai/): WUN.ai is developing Web Utility Nodes: small tools built on one open interface for people and AI agents.
 - [The Authority Layer](https://www.gerardoiornelas.com/authority-layer/): Architectural framework connecting human-readable intent to machine-enforceable capabilities for autonomous agents.
 - [UI-GATES Research](https://github.com/gerardoiornelas/uigates): An experimental project investigating evidence in AI-assisted software work. Existing workflow, engine, and evaluation tools have not demonstrated token savings or a learning benefit. Verification claims at handoff are open research; no feature or results yet.
 - [Compound Engineering Playbook](https://www.gerardoiornelas.com/compound-engineering/): Reference workflow for planning changes, recording verification evidence, and candidate lessons. Efficiency and learning benefits remain unestablished.
@@ -18,7 +18,7 @@ Gerardo I. Ornelas operates across two interconnected domains where AI-era busin
 Building software since 2009 (17+ years), including roles at Florida Blue, GE Digital, Verizon and American Family Insurance.
 
 - Managing Partner & CTO, Crittora (Mar 2025 – present): Sets the technical vision and strategy for a cryptographic control platform. Gerardo authored the Agent Permission Protocol (APP), which Crittora stewards.
-- Principal, Violetek (Jul 2017 – present): Violetek is the parent company and venture platform. It helps develop Crittora, DonorOps and WUN.ai.
+- Principal, Violetek (Jul 2017 – present): Violetek is the parent company and venture platform. It helps develop Crittora and DonorOps, and created WUN.ai.
 - Senior Engineering Manager, American Family Insurance (Sep 2023 – Mar 2025)
 - UI Architect, American Family Insurance (May 2020 – Sep 2023): Worked on accessible web components and an enterprise component library.
 - IT Manager, Design Technology, Verizon (Dec 2018 – Mar 2020): Led software engineers on UI development and the Verizon Design System component library.

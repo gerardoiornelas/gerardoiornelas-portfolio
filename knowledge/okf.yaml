@@ -15,6 +15,7 @@ receipt_tool: ../scripts/create-okf-receipt.js
 site_runtime: Astro 7 with React 18
 site_routes: ../src/pages
 site_views: ../src/views
+projects: ../src/components/Projects/Projects.api.ts
 site_build_output: ../public
 migration_evidence: receipts/2026-09-13-astro-react-migration.md
 receipt_learning: ../docs/compound-engineering/receipt-learning.md
