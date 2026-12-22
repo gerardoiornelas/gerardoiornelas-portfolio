@@ -747,6 +747,29 @@ export const Head: HeadFC<BlogPostPageData> = ({ data }) => {
         "Claim Verification",
       ],
     },
+    "/platforms-ambient-authority-impersonation-scams": {
+      title: "How Platforms Lend Authority to Impersonation Scams",
+      description:
+        "Paid placement can make an impostor look official before a person evaluates the claim. How platforms, businesses and users can divide responsibility.",
+      keywords: [
+        "ambient authority",
+        "impersonation scams",
+        "platform accountability",
+        "ad optimization",
+        "advertiser verification",
+        "ranking interfaces",
+        "FTC impersonation rule",
+        "paid search scams",
+      ],
+      about: [
+        "Ambient Authority",
+        "Impersonation Scams",
+        "Platform Accountability",
+        "Advertiser Verification",
+        "Ad Optimization",
+        "Ranking Interfaces",
+      ],
+    },
   }
 
   const topic = topicConfig[slug] ?? {
