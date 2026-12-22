@@ -1,7 +1,7 @@
 ---
 title: The Scam Can Start With the Interface That Looks Official. Blog Article
 type: task-receipt
-status: partial
+status: verified
 intent: Add the Authority & Trust article on how online platforms lend ambient
   authority to impersonation scams, grounded in the FTC's Sept. 2026 public
   comment inquiry, Oct. 22, 2026 GovAssist/Entry complaint, and Oct. 2026
@@ -19,10 +19,10 @@ authorization:
     receipt and graph refresh, then commit and push to origin main.
   valid_until: Task completion.
 acceptance:
-  status: partial
-  human_review: pending
-  reviewer: Pending Gerardo I. Ornelas review of the live page; automated checks
-    passed.
+  status: verified
+  human_review: accepted
+  reviewer: Gerardo I. Ornelas accepted the published article and receipt on
+    2026-12-22.
   evidence:
     - Astro build compiled
       /blog/platforms-ambient-authority-impersonation-scams/index.html (43
