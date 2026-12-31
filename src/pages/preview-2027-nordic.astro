@@ -1,4 +1,5 @@
 ---
+import portrait from "../images/hero-gerardo-i-ornelas-casual.png?url"
 // Scandinavian variant of the 2027 preview. Standalone: no analytics, not indexed, not in the sitemap.
 const pillars = [
   ["The flaw", "What broke, who is exposed, and the one thing to do about it today."],
@@ -28,9 +29,10 @@ a{color:inherit;text-decoration:none} a:focus-visible{outline:3px solid var(--fj
 .w{max-width:1200px;margin:0 auto;padding-left:40px;padding-right:40px}
 nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:30px;padding-bottom:30px}
 nav b{font-weight:600;font-size:19px} nav div{display:flex;gap:34px;flex-wrap:wrap;color:var(--mute);font-size:16px}
-header{padding-top:96px;padding-bottom:88px}
+header{display:grid;grid-template-columns:1.45fr 1fr;gap:48px;align-items:center;padding-top:48px;padding-bottom:88px}
+.me{width:100%;max-width:440px;height:auto;justify-self:end;-webkit-mask-image:radial-gradient(ellipse 50% 52% at 50% 46%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 50% 52% at 50% 46%,#000 60%,transparent 100%)}
 .kick{color:var(--fjord);font-weight:600;font-size:15px;margin-bottom:22px}
-h1{font-weight:300;font-size:clamp(48px,8.4vw,104px);line-height:1.04;letter-spacing:-.03em}
+h1{font-weight:300;font-size:clamp(48px,7vw,92px);line-height:1.04;letter-spacing:-.03em}
 .lead{max-width:600px;font-size:21px;color:var(--mute);margin-top:30px}
 .btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:42px}
 .btn{padding:16px 28px;border-radius:999px;border:1px solid var(--primary);font-weight:500;font-size:16px}
@@ -56,7 +58,7 @@ h3{font-weight:400;font-size:30px;letter-spacing:-.01em;margin-bottom:12px;paddi
 .rows>div{display:grid;grid-template-columns:210px 1fr;gap:20px;padding:24px 0;border-top:1px solid var(--line)}
 .rows b{font-weight:600}
 footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:40px;padding-bottom:40px;color:var(--mute);font-size:15px}
-@media (max-width:900px){.compare,.review{grid-template-columns:1fr} .review{gap:44px} .three{grid-template-columns:1fr;gap:44px;padding-top:80px;padding-bottom:80px}}
+@media (max-width:900px){header{grid-template-columns:1fr} .me{justify-self:center;max-width:360px} .compare,.review{grid-template-columns:1fr} .review{gap:44px} .three{grid-template-columns:1fr;gap:44px;padding-top:80px;padding-bottom:80px}}
 @media (max-width:640px){.w{padding-left:22px;padding-right:22px} nav div{gap:18px} header{padding-top:52px;padding-bottom:56px} .btn{width:100%;text-align:center} figure{padding:28px 18px} .rows>div{grid-template-columns:1fr;gap:4px}}
 </style>
 </head>
@@ -64,10 +66,13 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding
 <nav class="w"><b>Gerardo I. Ornelas</b><div><a href="/">Current site</a><a href="/preview-2027/">Dark variant</a><a href="#review">Review</a><a href="/#contact">Contact</a></div></nav>
 <main>
 <header class="w">
+  <div>
   <p class="kick">Systems engineer</p>
   <h1>Designed to hold.</h1>
   <p class="lead">I design secure, resilient systems. Plain answers on the technology your family and business depend on.</p>
   <div class="btns"><a class="btn go" href="/#contact">Request a pre-launch review</a><a class="btn" href="#review">What gets reviewed</a></div>
+  </div>
+  <img class="me" src={portrait} width="614" height="791" alt="Gerardo I. Ornelas">
 </header>
 <section class="w" aria-label="Two designs compared">
   <div class="compare">
