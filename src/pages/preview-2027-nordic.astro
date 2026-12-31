@@ -1,0 +1,99 @@
+---
+// Scandinavian variant of the 2027 preview. Standalone: no analytics, not indexed, not in the sitemap.
+const pillars = [
+  ["The flaw", "What broke, who is exposed, and the one thing to do about it today."],
+  ["The design", "How I would have built it so that it could not happen."],
+  ["The check", "Questions you can ask of any app or device before you trust it."],
+]
+const review = [
+  ["Who can act", "Every action checked against who is asking and what they own."],
+  ["What is exposed", "The data you hold, where it travels, and what you can stop collecting."],
+  ["Where secrets live", "Keys, tokens and admin access, and who can reach them."],
+  ["When it fails", "What breaks safely, what you can see, and how you recover."],
+]
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Design preview, Scandinavian | Gerardo I. Ornelas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap">
+<style is:global>
+:root{--paper:#F4F2ED;--sand:#E8E3D9;--card:#FCFBF8;--ink:#22262A;--mute:#565C61;--fjord:#2F5D6B;--clay:#A24A26;--line:#D6D0C4}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font:400 18px/1.65 Manrope,sans-serif}
+a{color:inherit;text-decoration:none} a:focus-visible{outline:3px solid var(--fjord);outline-offset:3px}
+.w{max-width:1200px;margin:0 auto;padding-left:40px;padding-right:40px}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:30px;padding-bottom:30px}
+nav b{font-weight:600;font-size:19px} nav div{display:flex;gap:34px;flex-wrap:wrap;color:var(--mute);font-size:16px}
+header{padding-top:96px;padding-bottom:88px}
+.kick{color:var(--fjord);font-weight:600;font-size:15px;margin-bottom:22px}
+h1{font-weight:300;font-size:clamp(48px,8.4vw,104px);line-height:1.04;letter-spacing:-.03em}
+.lead{max-width:600px;font-size:21px;color:var(--mute);margin-top:30px}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:42px}
+.btn{padding:16px 28px;border-radius:999px;border:1px solid var(--ink);font-weight:500;font-size:16px}
+.btn.go{background:var(--ink);color:var(--paper)}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+figure{background:var(--card);border-radius:20px;padding:40px 36px 34px;display:flex;flex-direction:column;align-items:center}
+figure h2{align-self:flex-start;font-size:15px;font-weight:600;margin-bottom:28px}
+.node{width:100%;max-width:280px;text-align:center;padding:14px 12px;border-radius:12px;background:var(--sand);font-weight:500;font-size:16px;line-height:1.35}
+.stem{width:2px;height:30px;background:var(--line)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;max-width:420px}
+.pair .node{display:flex;align-items:center;justify-content:center}
+.node.bad{background:transparent;border:2px dashed var(--clay);color:var(--clay)}
+.node.gate{background:var(--fjord);color:#fff}
+.stem.ok{background:var(--fjord)}
+figcaption{margin-top:auto;padding-top:28px;color:var(--mute);font-size:16px;text-align:center}
+.fine{text-align:center;color:var(--mute);font-size:14px;margin-top:18px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:56px;padding-top:128px;padding-bottom:128px}
+h3{font-weight:400;font-size:30px;letter-spacing:-.01em;margin-bottom:12px;padding-top:24px;border-top:1px solid var(--ink)}
+.three p,.rows p{color:var(--mute)}
+.band{background:var(--sand)}
+.review{display:grid;grid-template-columns:1fr 1.25fr;gap:72px;padding-top:112px;padding-bottom:112px}
+.review h2{font-weight:300;font-size:clamp(38px,4.6vw,58px);line-height:1.12;letter-spacing:-.02em}
+.rows>div{display:grid;grid-template-columns:210px 1fr;gap:20px;padding:24px 0;border-top:1px solid #C9C2B3}
+.rows b{font-weight:600}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding-top:40px;padding-bottom:40px;color:var(--mute);font-size:15px}
+@media (max-width:900px){.compare,.review{grid-template-columns:1fr} .review{gap:44px} .three{grid-template-columns:1fr;gap:44px;padding-top:80px;padding-bottom:80px}}
+@media (max-width:640px){.w{padding-left:22px;padding-right:22px} nav div{gap:18px} header{padding-top:52px;padding-bottom:56px} .btn{width:100%;text-align:center} figure{padding:28px 18px} .rows>div{grid-template-columns:1fr;gap:4px}}
+</style>
+</head>
+<body>
+<nav class="w"><b>Gerardo I. Ornelas</b><div><a href="/">Current site</a><a href="/preview-2027/">Dark variant</a><a href="#review">Review</a><a href="/#contact">Contact</a></div></nav>
+<main>
+<header class="w">
+  <p class="kick">Systems engineer</p>
+  <h1>Designed to hold.</h1>
+  <p class="lead">I design secure, resilient systems. Plain answers on the technology your family and business depend on.</p>
+  <div class="btns"><a class="btn go" href="/#contact">Request a pre-launch review</a><a class="btn" href="#review">What gets reviewed</a></div>
+</header>
+<section class="w" aria-label="Two designs compared">
+  <div class="compare">
+    <figure>
+      <h2>As built</h2>
+      <div class="node">Any login</div><div class="stem"></div>
+      <div class="node">The app's server</div><div class="stem"></div>
+      <div class="pair"><div class="node">Your child's data</div><div class="node bad">Every other child's data</div></div>
+      <figcaption>It never asked: is this yours?</figcaption>
+    </figure>
+    <figure>
+      <h2>Designed to hold</h2>
+      <div class="node">Any login</div><div class="stem ok"></div>
+      <div class="node gate">Is this yours?</div><div class="stem ok"></div>
+      <div class="node">Your child's data</div>
+      <figcaption>One check, on every request. Anything else is refused and logged.</figcaption>
+    </figure>
+  </div>
+  <p class="fine">Illustrative design, not a client system.</p>
+</section>
+<section class="three w">{pillars.map(([t, d]) => <div><h3>{t}</h3><p>{d}</p></div>)}</section>
+<section class="band" id="review"><div class="w review">
+  <div><p class="kick">For founders about to launch</p><h2>Before real users touch it.</h2></div>
+  <div class="rows">{review.map(([t, d]) => <div><b>{t}</b><p>{d}</p></div>)}</div>
+</div></section>
+</main>
+<footer class="w"><span>San Antonio, TX</span><span>Design preview</span></footer>
+</body>
+</html>
