@@ -52,7 +52,7 @@ export default defineConfig({
   // Existing links include both slashless and trailing-slash URLs.
   trailingSlash: "ignore",
   integrations: [react(), sitemap({
-    filter: page => !/\/404\/?$/.test(page),
+    filter: page => !/\/(404|preview-2027|preview-2027-nordic|preview-2027-violetek)\/?$/.test(page),
     serialize: serializeSitemapItem,
   })],
   vite: {
